@@ -17,13 +17,15 @@ An online food ordering and order tracking system developed using HTML, CSS and 
 - HTML5 – Page structure
 - CSS3 – Styling and responsive layout
 - JavaScript – Application functionality and interactivity
+
 ## Project Structure
 
+```text
 Smart-Canteen/
 │
-├── 2026BCS0013_canteen_index.html
-├── 2026BCS0013_canteen_style.css
-├── 2026BCS0013_canteen_script.js
+├── index.html
+├── style.css
+├── script.js
 ├── README.md
 │
 ├── logo.png
@@ -37,6 +39,7 @@ Smart-Canteen/
 ├── popcorn.jpg
 ├── sadhya.jpg
 └── toast.jpg
+```
 
 ## How to Run
 
