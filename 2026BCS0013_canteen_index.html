@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Smart Canteen</title>
+        <link rel="stylesheet" href="2026BCS0013_canteen_style.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <header>
+            <div class="logo">
+            <img src="logo.png">
+            </div>
+            <div>
+                <h1>Smart Canteen</h1>
+            </div>
+        </header>
+        <nav>
+            <a href="#Home">Home</a>
+            <a href="#Menu">Menu</a>
+            <a href="#Cart">
+            My Cart (<span id="cartCount">0</span>)
+            </a>
+            <a href="#Orders">My Orders</a>
+        </nav>
+        <section id="Home" class="home">
+            <div>
+                <img src="pizza.jpg">
+            </div>
+            <div>
+                <h2>Welcome to Smart Canteen</h2>
+                <p>This is Smart Canteen.The one-stop solution to your tummy rumbles. We aim to make filled and fueled for you classes.</p>
+                <button><a href="#Menu">Explore Menu</a></button>
+            </div>
+            <div>
+                <img src="burger.jpg">
+            </div>
+        </section>
+        <hr>
+        <section id="Menu" class="menu">
+        <h2>Menu</h2>
+        
+        <p id="availabilityNotice"></p>
+        
+        <div class="menu-controls" id="menu-control">
+            <input type="text" id="search" placeholder="Search food items...">
+        </div>
+        <input type="checkbox" class="avail" id="av">Available items only</button>
+
+        <div class="categories">
+            <button>All</button>
+            <button>Breakfast</button>
+            <button>Meals</button>
+            <button>Snacks</button>
+            <button>Beverages</button>
+        </div>
+
+        <div class="menu-container" id="menuItems">          
+            
+        </div>
+        </section>
+        <hr>
+        <section id="Cart" class="ordercart">
+            <div class="cart">
+                <h2>My Cart</h2>
+
+                <div id="cartItems">
+                    <p><strong>No items added to cart</strong></p>
+                </div>
+
+                <div class="cart-total">
+                    <h3>Total payable amount: ₹<span id="cartTotal">0</span></h3>
+                </div>
+
+            </div>
+            <div class="order" id="Order">
+            <form class="form" id="orderform">
+                <fieldset>
+                    <h2>Place your Order</h2>
+                    <label for="name">Full Name <span class="required">*</span></label>
+                    <br>
+                    <input type="text" id="name" placeholder="Enter your full name.." required>
+                    <br>
+                    <label for="roll">Roll Number<span class="required">*</span></label>
+                    <br>
+                    <input type="text" id="roll" placeholder="Enter your roll number.." required>
+                    <br>
+                    <label for="num">Contact Number <span class="required">*</span></label>
+                    <br>
+                    <input type="tel" id="num" placeholder="Enter your contact number.." required>
+                    <br>
+                    <input type="submit" value="Place Order">
+                    <p id="message"></p>
+                </fieldset>
+            </form>
+            </div>
+
+        </section>
+        <hr>
+        <section id="Orders" class="orderrecord">
+            <h2>My Orders </h2>
+            <div id="orderlist">
+                <p><strong>No orders placed yet.</strong></p>
+            </div>
+        </section>
+        <footer>
+            <div>
+                <p>Created by: Mess Commitee, IIIT Kottayam</p>
+            </div>
+            <div>
+                <a href="https://www.iiitkottayam.ac.in/#!/home">iiitkottayam.ac.in</a>
+            </div>
+        </footer>
+    <script src="2026BCS0013_canteen_script.js"></script>
+    </body>
+</html>
