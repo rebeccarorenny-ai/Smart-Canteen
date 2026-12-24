@@ -23,9 +23,9 @@ An online food ordering and order tracking system developed using HTML, CSS and 
 ```text
 Smart-Canteen/
 │
-├── index.html
-├── style.css
-├── script.js
+├── canteen_index.html
+├── canteen_style.css
+├── canteen_script.js
 ├── README.md
 │
 ├── logo.png
@@ -45,7 +45,7 @@ Smart-Canteen/
 
 1. Clone or download this repository.
 2. Open the project folder.
-3. Open `index.html` in your browser.
+3. Open `canteen_index.html` in your browser.
 4. Explore the menu, add items to your cart and place an order.
 
 ## Project Scope
